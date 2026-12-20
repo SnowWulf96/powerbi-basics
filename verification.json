@@ -1,0 +1,10 @@
+{
+  "slug": "powerbi-basics",
+  "lessons": 30,
+  "modules": 10,
+  "nodeTests": 8,
+  "executionChecks": 128,
+  "sourceHash": "cf0e6fb8b0c06c93584841c87a4804521ad7947a47c33435315db396081bd8e1",
+  "status": "passed",
+  "runtime": "Pyodide 0.27.7"
+}
